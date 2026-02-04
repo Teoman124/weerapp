@@ -7,3 +7,5 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', [PostController::class, 'index'])->name('posts.index');
 
 Route::get('/map', [MapController::class, 'index']);
+
+Route::get('/api/weather/{city}', [MapController::class, 'getWeather']);
